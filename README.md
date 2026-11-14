@@ -5,7 +5,7 @@ Aspiring Penetration Tester | Currently focused on Web Application & Windows/AD 
 I'm building hands-on offensive security skills through CTFs, wargames, and lab environments. Currently working toward my eJPT certification and actively closing gaps in web and Windows/Active Directory penetration testing.
 
 ## 🔧 What I'm working on
-- 📚 Studying for **eJPT** (INE Security)
+- 📚 Currently studying for **CompTIA PenTest+ (PT0-003)**
 - 🕸️ Deep-diving web app security via PortSwigger Web Security Academy
 - 🪟 Learning Active Directory attack paths (Kerberoasting, lateral movement, privilege escalation)
 - 🚩 200+ rooms solved on TryHackMe
