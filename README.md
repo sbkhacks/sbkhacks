@@ -1,16 +1,16 @@
-
 # Hi, I'm Shashibhushan 👋
 
 **CompTIA PenTest+ Certified | B.Tech Cybersecurity Student | Aspiring Penetration Tester**
 
-I'm a cybersecurity student focused on offensive security, web application security, and Windows/Active Directory penetration testing. I'm continuously developing my practical skills through CTFs, wargames, security research, and hands-on lab environments.
+I'm passionate about offensive security, with a focus on Web Application Security, Network Security and Windows/Active Directory Security.   
+I'm continuously developing my practical skills through CTFs, security research and hands-on lab environments.
+
 
 ## 🏅 Certifications
 
-- **CompTIA PenTest+ (PT0-003)**
-  - Issued: December 2026
-  - Valid until: December 2029
-  - [Verify Certification](https://www.credly.com/badges/a0f97e6a-81cc-481f-aee6-c0d3b44f5dd2/public_url)
+<a href="https://www.credly.com/badges/a0f97e6a-81cc-481f-aee6-c0d3b44f5dd2/public_url">
+  <img src="assets/PenTest+.png" width="100" alt="CompTIA PenTest+" hspace="30">
+</a>
 
 ## 🔧 What I'm working on
 
@@ -58,7 +58,7 @@ I'm a cybersecurity student focused on offensive security, web application secur
 
 ## 📫 Connect
 
-- [LinkedIn](https://www.linkedin.com/in/shashibhushan-kumar-4b7a00290)
+- [LinkedIn](https://www.linkedin.com/in/sbkhacks)
 - [TryHackMe](https://tryhackme.com/p/sbk77)
 - [HackTheBox](https://profile.hackthebox.com/profile/019fe2cb-c5ea-722a-989e-001c401a4465)
 
