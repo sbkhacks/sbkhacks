@@ -1,16 +1,9 @@
 # Hi, I'm Shashibhushan 👋
 
-**CompTIA PenTest+ Certified | B.Tech Cybersecurity Student | Aspiring Penetration Tester**
+**CompTIA PenTest+ Certified | B.Tech Student | Aspiring Penetration Tester**
 
 I'm passionate about offensive security, with a focus on Web Application Security, Network Security and Windows/Active Directory Security.   
 I'm continuously developing my practical skills through CTFs, security research and hands-on lab environments.
-
-
-## 🏅 Certifications
-
-<a href="https://www.credly.com/badges/a0f97e6a-81cc-481f-aee6-c0d3b44f5dd2/public_url">
-  <img src="assets/PenTest+.png" width="100" alt="CompTIA PenTest+" hspace="30">
-</a>
 
 ## 🔧 What I'm working on
 
